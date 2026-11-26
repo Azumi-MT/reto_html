@@ -178,17 +178,22 @@
             <p>También puedes encontrarme en Facebook:</p>
             <a class="enlace-contacto" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Mi Facebook</a>
 
-            <form action="#" method="post">
+            <form id="formulario-contacto" action="#" method="post" novalidate>
                 <label for="nombre">Nombre:</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                <p class="error" id="error-nombre"></p>
 
                 <label for="correo">Correo electrónico:</label>
                 <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                <p class="error" id="error-correo"></p>
 
                 <label for="mensaje">Mensaje:</label>
-                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                <textarea id="mensaje" name="mensaje" rows="4" maxlength="300" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                <p id="contador">0 / 300</p>
+                <p class="error" id="error-mensaje"></p>
 
                 <button class="boton" type="submit">Enviar mensaje</button>
+                <p class="exito" id="mensaje-exito"></p>
             </form>
         </section>
 

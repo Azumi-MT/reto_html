@@ -416,8 +416,8 @@ select,
 textarea {
     width: 100%;
     padding: 12px 14px;
-    background-color: var(--negro);
-    color: var(--negro);
+    background-color: #ffffff;
+    color: #1f1f1f;
     border: 1px solid var(--blanco-puro);
     border-radius: 6px;
     font: inherit;
@@ -558,6 +558,13 @@ body.oscuro {
 --negro:      #8e77f6;
 --primario: #a3a6fa;
 }
+body.oscuro input,
+body.oscuro select,
+body.oscuro textarea {
+    background-color: #18181b;
+    color: #ffffff;
+}
+
 body.oscuro .tarjeta { background-color: #000000; }
 /* Clase para ocultar elementos */
 .oculto {
@@ -604,4 +611,33 @@ body.oscuro .tarjeta { background-color: #000000; }
     .fila {
         grid-template-columns: 1fr;
     }
+}
+/* Mensajes de error, éxito y contador */
+.error {
+    color: #991b1b;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.exito {
+    color: #166534;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+#contador {
+    font-size: 0.85rem;
+    color: #3b0764;
+}
+
+body.oscuro .error {
+    color: #ff8a80;
+}
+
+body.oscuro .exito {
+    color: #86efac;
+}
+
+body.oscuro #contador {
+    color: #b9c2d7;
 }
