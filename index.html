@@ -12,29 +12,29 @@
 
     <link rel="stylesheet" href="estilo.css">
     <script src="js/app.js" defer></script>
-
-
 </head>
 
 <body>
 
     <header class="cabecera">
-        <p class="saludo" id="saludo">Hola</p>
-        <h1>Bienvenid@s a mi portafolio</h1>
-
-        <div><p>Hola, soy Azumi, estudiante de Ingeniería de Software con IA</p>
+        <div class="cabecera-info">
+            <p class="saludo" id="saludo">Hola</p>
+            <h1>Bienvenid@s a mi portafolio</h1>
+            <p>Hola, soy Azumi, estudiante de Ingeniería de Software con IA</p>
         </div>
-        <nav class="menu">
-            <a href="#sobre-mi">Sobre mí</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#formacion">Formación</a>
-            <a href="#mis-metas">Mis metas</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
-        <button class="boton-tema"
-                   id="boton-tema">Modo oscuro</button>
+
+        <div class="cabecera-acciones">
+            <nav class="menu">
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#formacion">Formación</a>
+                <a href="#mis-metas">Mis metas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <button class="boton-tema" id="boton-tema" type="button">Modo oscuro</button>
+        </div>
     </header>
 
     <main>
@@ -44,118 +44,70 @@
                 <h2 class="titulo-especial">Sobre mí</h2>
                 <p class="parrafo-especial">
                     ¡Hola! Soy Azumi, estudiante de Ingeniería de Software con Inteligencia Artificial en SENATI.
-                    Me considero una persona curiosa, perseverante y comprometida con mi aprendizaje. 
+                    Me considero una persona curiosa, perseverante y comprometida con mi aprendizaje.
                 </p>
-               <p class="extra oculto parrafo-especial">
-                 Me gusta descubrir cosas nuevas, enfrentar retos y encontrar soluciones a través de la tecnología.
-                 Actualmente, estoy desarrollando mis conocimientos en programación y desarrollo web, con el propósito de fortalecer mis habilidades, adquirir nuevas experiencias y crecer tanto personal como profesionalmente en el mundo tecnológico.
-              </p>
+                <p class="extra oculto parrafo-especial">
+                    Me gusta descubrir cosas nuevas, enfrentar retos y encontrar soluciones a través de la tecnología.
+                    Actualmente, estoy desarrollando mis conocimientos en programación y desarrollo web, con el propósito de fortalecer mis habilidades, adquirir nuevas experiencias y crecer tanto personal como profesionalmente en el mundo tecnológico.
+                </p>
                 <button class="boton" id="leer-mas" type="button">Leer más</button>
             </div>
 
             <div class="hero-imagen">
-                <img class="imagen" src="imagenes/girl_bn.png" alt="Ilustración de Azumi en blanco y negro">
+                <img src="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da849447a4a9d655c8f285c93186" 
+                class="foto-perfil" alt="Ilustración de perfil de Azumi">
             </div>
         </section>
 
-        <section class="seccion" id="habilidades">
+        <section class="tarjeta" id="habilidades">
             <h2>Habilidades</h2>
 
-            <div class="contenedor-tarjetas">
-                <article class="tarjeta-servicio">
-                    <h3>HTML</h3>
-                    <p>Aprendiendo a crear estructuras para páginas web.</p>
-                </article>
-
-                <article class="tarjeta-servicio">
-                    <h3>CSS</h3>
-                    <p>Aprendiendo a diseñar y dar estilo a páginas web.</p>
-                </article>
-
-                <article class="tarjeta-servicio">
-                    <h3>Python</h3>
-                    <p>Practicando lógica y fundamentos de programación.</p>
-                </article>
-
-                <article class="tarjeta-servicio">
-                    <h3>Trabajo en equipo</h3>
-                    <p>Desarrollando comunicación y colaboración.</p>
-                </article>
-            </div>
-
-            <h3 class="subtitulo">Tecnologías que estoy aprendiendo</h3>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Tecnología</th>
-                        <th>Conocimiento</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>HTML</td>
-                        <td>Básico</td>
-                    </tr>
-                    <tr>
-                        <td>CSS</td>
-                        <td>Básico</td>
-                    </tr>
-                    <tr>
-                        <td>Python</td>
-                        <td>Básico</td>
-                    </tr>
-                </tbody>
-            </table>
+            <ul class="lista-habilidades">
+                <li>HTML semántico</li>
+                <li>CSS y diseño de interfaz</li>
+                <li>JavaScript básico</li>
+                <li>Python</li>
+                <li>Trabajo en equipo</li>
+            </ul>
         </section>
 
-        <section class="seccion" id="servicios">
+        <section class="tarjeta" id="servicios">
             <h2>Servicios</h2>
+            <p>Lo que puedo hacer</p>
 
             <div class="fila" id="servicios-lista"></div>
         </section>
 
-        <section class="seccion" id="proyectos">
-            <h2>Proyectos</h2>
+        <section class="tarjeta" id="proyectos">
+            <h2>Mis proyectos</h2>
 
-            <div class="contenedor-proyectos">
-                <article class="tarjeta-proyecto">
-                    <h3>Mi primer sitio web</h3>
-                    <p>
-                        Desarrollo de una página web utilizando
-                        HTML y CSS para organizar y diseñar su contenido.
-                    </p>
-                    <span>HTML | CSS</span>
-                </article>
-
-                <article class="tarjeta-proyecto">
-                    <h3>Proyecto de programación</h3>
-                    <p>
-                        Prácticas de programación para fortalecer
-                        mis conocimientos y resolver problemas.
-                    </p>
-                    <span>Python</span>
-                </article>
-
-                <article class="tarjeta-proyecto">
-                    <h3>Proyecto académico</h3>
-                    <p>
-                        Desarrollo de actividades y propuestas
-                        tecnológicas durante mi formación profesional.
-                    </p>
-                    <span>Tecnología | IA</span>
-                </article>
-            </div>
+            <div class="fila" id="proyectos-lista"></div>
         </section>
 
         <section class="tarjeta" id="formacion">
-            <h2>Mi Formación</h2>
-            <p>
-                Actualmente estudio Ingeniería de Software con Inteligencia Artificial en SENATI, 
-                donde estoy desarrollando mis conocimientos y habilidades en el mundo de la tecnología.
-            </p>
-            <img src="https://static.vecteezy.com/system/resources/previews/056/289/479/non_2x/marketing-team-brainstorming-in-a-glossy-flexible-workspace-concept-as-camera-movement-zoom-into-the-team-digital-whiteboard-during-a-brainstorming-session-scene-a-collaborative-a-pure-set-3-free-vector.jpg"
-                 alt="girl_bn" width="200">
+            <h2>Formación</h2>
+            <table class="tabla">
+                <caption>Estudios y cursos</caption>
+                <thead>
+                    <tr>
+                        <th>Año</th>
+                        <th>Estudio</th>
+                        <th>Institución</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026</td>
+                        <td>Ingeniería de software con IA</td>
+                        <td>SENATI</td>
+                    </tr>
+                    <tr>
+                        <td>2026</td>
+                        <td>Desarrollo web</td>
+                        <td>SENATI</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <section class="tarjeta" id="mis-metas">
@@ -181,19 +133,19 @@
             <form id="formulario-contacto" action="#" method="post" novalidate>
                 <label for="nombre">Nombre:</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
-                <p class="error" id="error-nombre"></p>
+                <p class="error" id="error-nombre" aria-live="polite"></p>
 
                 <label for="correo">Correo electrónico:</label>
                 <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
-                <p class="error" id="error-correo"></p>
+                <p class="error" id="error-correo" aria-live="polite"></p>
 
                 <label for="mensaje">Mensaje:</label>
                 <textarea id="mensaje" name="mensaje" rows="4" maxlength="300" placeholder="Escribe tu mensaje aquí..." required></textarea>
-                <p id="contador">0 / 300</p>
-                <p class="error" id="error-mensaje"></p>
+                <p id="contador" aria-live="polite">0 / 300</p>
+                <p class="error" id="error-mensaje" aria-live="polite"></p>
 
                 <button class="boton" type="submit">Enviar mensaje</button>
-                <p class="exito" id="mensaje-exito"></p>
+                <p class="exito" id="mensaje-exito" aria-live="polite"></p>
             </form>
         </section>
 

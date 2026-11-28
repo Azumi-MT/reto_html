@@ -44,25 +44,51 @@ botonLeerMas.addEventListener("click", function () {
     }
 });
 
-// 6. Servicios dinámicos
+// 6. Servicios y proyectos dinámicos
 const servicios = [
     {
-        titulo: "Diseño web",
-        texto: "Creación de páginas web sencillas utilizando HTML y CSS."
+        titulo: "Páginas web",
+        texto: "Sitios informativos claros y ordenados."
     },
     {
-        titulo: "Desarrollo web",
-        texto: "Organización de contenido y personalización de sitios web."
+        titulo: "Diseño adaptable",
+        texto: "Páginas que se ven bien en el celular."
     },
     {
-        titulo: "Programación básica",
-        texto: "Desarrollo de pequeños programas utilizando Python."
+        titulo: "Mantenimiento",
+        texto: "Actualización de textos e imágenes."
+    }
+];
+
+const proyectos = [
+    {
+        titulo: "Mi portafolio personal",
+        texto: "Desarrollo de mi página web personal utilizando HTML, CSS y JavaScript.",
+        imagen: "https://public-files.gumroad.com/b3xcw5gkau5ffvw2ybrtlo0mcu2y",
+        alt: "mi portafolio"
+    },
+    {
+        titulo: "mi primera pagina web",
+        texto: "Página de presentación personal creada con HTML y CSS.",
+        imagen: "https://img.freepik.com/psd-gratis/plantilla-diseno-negocio-degradado_23-2149295976.jpg",
+        alt: "mi sitio web"
+    },
+    {
+        titulo: "practicas con python",
+        texto: "Ejercicios de programación para desarrollar mis habilidades lógicas.",
+        imagen: "https://i.pinimg.com/736x/53/82/4b/53824bfa81a59c0b48fe45610b6cb82a.jpg",
+        alt: "practicas"
     }
 ];
 
 function crearServicio(servicio) {
+    const imagenHTML = servicio.imagen
+        ? `<img src="${servicio.imagen}" alt="${servicio.alt || servicio.titulo}">`
+        : "";
+
     return `
         <article class="mini-tarjeta">
+            ${imagenHTML}
             <h3>${servicio.titulo}</h3>
             <p>${servicio.texto}</p>
         </article>
@@ -72,6 +98,11 @@ function crearServicio(servicio) {
 const listaServicios = document.querySelector("#servicios-lista");
 for (const servicio of servicios) {
     listaServicios.innerHTML += crearServicio(servicio);
+}
+
+const listaProyectos = document.querySelector("#proyectos-lista");
+for (const proyecto of proyectos) {
+    listaProyectos.innerHTML += crearServicio(proyecto);
 }
 
 // 7. Formulario de contacto, contador y borrador
@@ -115,6 +146,7 @@ formulario.addEventListener("submit", function (evento) {
     const nombre = inputNombre.value.trim();
     const correo = inputCorreo.value.trim();
     const textoMensaje = inputMensaje.value.trim();
+    const correoValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo);
 
     let hayErrores = false;
 
@@ -123,8 +155,8 @@ formulario.addEventListener("submit", function (evento) {
         hayErrores = true;
     }
 
-    if (!correo.includes("@") || !correo.includes(".")) {
-        errorCorreo.textContent = "Ingresa un correo válido (con @ y punto).";
+    if (!correoValido) {
+        errorCorreo.textContent = "Ingresa un correo electrónico válido.";
         hayErrores = true;
     }
 
